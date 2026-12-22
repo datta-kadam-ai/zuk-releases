@@ -1,6 +1,8 @@
 # Hush
 
-Hush types what you say, in any Windows app. This page only holds the installers.
+Hush types what you say, in any Windows app.
+
+**New to Hush? Read the [starter guide](guide.md).**
 
 ## Install
 
