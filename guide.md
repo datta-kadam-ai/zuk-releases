@@ -1,6 +1,6 @@
 # Getting started with Hush
 
-Hush types what you say into any Windows app. Setting it up takes about five minutes.
+Hush types what you say into any Windows app. This page gets you set up and explains every part of it.
 
 **On this page:** [Set up](#1-set-up) · [Dictate](#2-dictate) · [Change the hotkey](#3-change-the-hotkey) · [Casual or formal](#4-switch-between-casual-and-formal) · [Every page](#5-every-page-in-hush) · [Tray menu](#6-the-tray-menu) · [Problems](#7-if-something-goes-wrong)
 
@@ -77,7 +77,7 @@ Under **Your own rules**, you can also write instructions in plain words, such a
 
 Add names and terms Hush should spell your way. If it keeps hearing one wrong, put the wrong version under **Misheard as**.
 
-- **Learn from my edits:** when you fix a misheard word within a minute, Hush adds it here for you. This works in most apps, but not all.
+- **Learn from my edits:** when you fix a misheard word within a minute, Hush adds it here for you. This works in many apps, but not all.
 - **Save recordings of my corrections:** off unless you turn it on. It sends the recording and text of dictations you fix to your own private GitHub storage. Don't use it for anything confidential.
 
 ### Insights
