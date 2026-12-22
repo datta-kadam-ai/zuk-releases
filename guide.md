@@ -108,6 +108,12 @@ This is where you replace your OpenRouter key. The other settings already work, 
 - **Skip it when it isn't needed:** types short, clear sentences faster.
 - **Service** and **Model:** for trying a different AI model.
 
+### Help
+
+<img src="images/help.png" width="700" alt="The Help page with a question and the assistant's answer">
+
+Opens this guide and the release notes. You can also ask the assistant how to do something, and it answers from this guide. It uses your OpenRouter credit, and it can't see your dictations or change your settings.
+
 ## 6. The tray menu
 
 Click the Hush icon near the clock:
@@ -138,4 +144,4 @@ When there's a new version, you also get a Windows notification and this message
 
 ## What leaves your computer
 
-Your recording goes to the speech service. The text, your dictionary and your style rules go to the service that tidies it up. Your keys are kept in Windows Credential Manager, and your history stays on your computer.
+Your recording goes to the speech service. The text, your dictionary and your style rules go to the service that tidies it up. Questions you ask on the **Help** page go to that service too. Your keys are kept in Windows Credential Manager, and your history stays on your computer.
