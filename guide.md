@@ -68,7 +68,7 @@ Under **Your own rules**, you can also write instructions in plain words, such a
 - **Language:** choose the one you speak, or **Detect automatically**.
 - **Boost quiet speech:** helps with whispering. Leave it on.
 - **Show a tiny bar while Hush is running:** a small line at the bottom of the screen.
-- **Update automatically:** installs new versions when you aren't using Hush. **Check for updates** looks right away.
+- **Update automatically:** looks for a new version once a day and installs it when you aren't using Hush. **Check for updates** looks right away.
 - **Start when I sign in:** opens Hush with Windows.
 
 ### Dictionary
@@ -112,7 +112,7 @@ This is where you replace your OpenRouter key. The other settings already work, 
 
 <img src="images/help.png" width="700" alt="The Help page with a question and the assistant's answer">
 
-Opens this guide and the release notes. You can also ask the assistant how to do something, and it answers from this guide. It uses your OpenRouter credit, and it can't see your dictations or change your settings.
+Opens this guide and shows what's new in the latest version. Click **More** for the notes of earlier versions. You can also ask the assistant how to do something, and it answers from this guide. It uses your OpenRouter credit, and it can't see your dictations or change your settings.
 
 ## 6. The tray menu
 
@@ -128,9 +128,13 @@ Click the Hush icon near the clock:
 | **Tone** | Switch between as you say it, casual and formal |
 | **Quit** | Close Hush. Closing the window leaves it running. |
 
-When there's a new version, you also get a Windows notification and this message in Hush:
+When Hush finds a new version, you also get a Windows notification and this message in Hush:
 
 <img src="images/update.png" width="700" alt="A message saying a new version is available, with an Update now button">
+
+After an update, Hush shows what's new. Click **OK** to close the window.
+
+<img src="images/whats-new.png" width="480" alt="The window that says which version Hush was updated to and what's new">
 
 ## 7. If something goes wrong
 
